@@ -57,7 +57,6 @@ public class ObjectiveManager {
         registerObjective(new GoldenCratesObjective(), "GoldenCrates"); // FOR REMOVAL
         registerObjective(new EssentialsBalanceReceiveObjective(), "Essentials");
         registerObjective(new EssentialsBalanceSpendObjective(), "Essentials");
-        registerObjective(new ExcellentCratesObjective(), "ExcellentCrates");
         registerObjective(new XPrisonRankupObjective(), "X-Prison");
         registerObjective(new ODailyQuestsObjective("ODailyQuests"));
 
